@@ -1,0 +1,50 @@
+.flat-fee-text {
+    display: flex;
+    align-items: center;
+    margin: 20px 20px;
+}
+
+.reverse-shipment-return {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 20px;
+}
+
+.reverse-shipment-enableReturnFees {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.text-enableReturnFees {
+    font-size: 18px;
+}
+
+.returnCharge-flex {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.returnCharge-flex input {
+
+    border: 1px solid lightgrey;
+    padding: 10px;
+    text-align: center;
+    border-radius: 4px;
+    color: black;
+}
+
+.returnCharge-flex select {
+    padding: 10px 30px;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+}
+
+.one-time-charge {
+
+    display: flex;
+    align-items: center;
+    margin: 0px 20px;
+}

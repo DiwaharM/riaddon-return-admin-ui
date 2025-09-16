@@ -1,0 +1,67 @@
+.ri-webhook-title {
+    width: 25%;
+    font-size: 13px;
+    text-align: center;
+}
+
+.automatiom-toggle {
+    background: none;
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    width: 50%;
+    max-width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+
+.popup-content h3 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    color: #333;
+}
+
+
+.popup-content button {
+    /* margin-top: 15px; */
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /* font-size: 1em; */
+}
+
+.ri-td-header-webhook {
+    width: 25%;
+    padding: 20px 0px;
+    text-align: center;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.ri-delete-webhook {
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}

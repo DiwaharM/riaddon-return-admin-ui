@@ -1,0 +1,118 @@
+.notesContainer {
+
+    width: 482px;
+
+}
+
+.notesContainerFlex {
+    flex: 2;
+    padding: 0px 0px;
+    background-color: #fff;
+    padding: 20px 10px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.notesTitle {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.noteInput {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.notesList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    height: 300px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+.message{
+    color: black;
+    font-size: 14px;
+}
+.noteItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    // border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+
+.noteInputMessage {
+    width: 80%;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+.noteInputMessage input {
+    width: 80%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+.updateSubmit {
+    width: 20%;
+    padding: 10px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+.updatedButton{
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+
+.flexUpdteInput {
+    display: flex;
+    margin: 10px 0px;
+    align-items: stretch;
+}
+
+.email {
+    color: mediumblue;
+    margin-right: 8px;
+    font-size: 13px;
+}
+
+.noteText {
+    flex-grow: 1;
+    margin: 0 12px;
+}
+
+.timestamp {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.editButton,
+.deleteButton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #555;
+}
+
+.editButton:hover {
+    color: #007BFF;
+}
+
+.deleteButton:hover {
+    color: #E63946;
+}

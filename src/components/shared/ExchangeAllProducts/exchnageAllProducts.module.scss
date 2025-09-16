@@ -1,0 +1,88 @@
+.container {
+    // padding: 20px;
+    // max-width: 400px;
+    // margin: auto;
+    // border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    max-width: 800px;
+}
+
+.searchBar {
+    width: 100%;
+    padding: 10px 0px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding-left: 10px;
+    margin: 10px 0px;
+}
+
+.productsContainer {
+    // max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    padding: 10px 5px;
+    margin: 10px 0px;
+}
+
+.productCard {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.radio {
+    margin-right: 10px;
+}
+
+.image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.productTitle {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.fixedButtonWrapper {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 10px 0px;
+    border-radius: 8px;
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 10px 20px;
+}
+
+.button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+

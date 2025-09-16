@@ -1,0 +1,190 @@
+{
+    "backMenu": [
+        {
+            "title": "Back To Shopify",
+            "icon": "keyboardarrowlefticon",
+            "id": "1",
+            "enable": true,
+            "link": "/idaa-apparels.myshopify.com/admin",
+            "subMenu": [
+                {
+                    "title": "SizeChart",
+                    "icon": "",
+                    "id": "102",
+                    "link": "/idaa-apparels.myshopify.com/admin",
+                    "enable": true,
+                    "actions": {
+                        "enableDownload": true,
+                        "enableUpload": true
+                    }
+                }
+            ]
+        }
+    ],
+    
+    "homeMenu": [
+        {
+            "title": "Home",
+            "icon": "homeicon",
+            "enable": true,
+            "link": "/home"
+        }
+    ],
+
+    "returns": [
+        {
+            "title": "Returns",
+            "icon": "dashboard",
+            "enable": true,
+            "link": "/returns"
+        }
+    ],
+    "analytics": [
+        {
+            "title": "Analytics",
+            "icon": "catalogicon",
+            "enable": true,
+            "link": "/analytics"
+        }
+    ],
+   "automation": [
+        {
+            "title": "Automation",
+            "icon": "catalogicon",
+            "enable": true,
+            "link": "/automation"
+        }
+    ],
+    "settingsMenu": [
+    {
+        "title": "Settings",
+        "icon": "settingicon",
+        "enable": true,
+        "subMenu": [
+            {
+                "title": "Return Portal",
+                "icon": "bookingicon",
+                "id": "1",
+                "link": "/return-portal",
+                "enable": true
+            },
+            {
+                "title": "Return Policies",
+                "icon": "bookingicon",
+                "id": "1",
+                "link": "/policies",
+                "enable": true
+            },
+            {
+                "title": "Return Reason",
+                "icon": "catalogicon",
+                "id": "2",
+                "link": "/returnreasons",
+                "enable": true
+            },
+            {
+                "title": "Exchange",
+                "icon": "catalogicon",
+                "id": "3",
+                "link": "/exchange",
+                "enable": true
+            },
+            {
+                "title": "Packages",
+                "icon": "packageicon",
+                "id": "4",
+                "link": "/packages",
+                "enable": true
+            },
+            {
+                "title": "Refunds",
+                "icon": "refundicon",
+                "id": "5",
+                "link": "/refunds",
+                "enable": true
+            },
+            {
+                "title": "Notification",
+                "icon": "notificationicon",
+                "id": "6",
+                "link": "/notifications",
+                "enable": true
+            },
+            {
+                "title": "Warehouses",
+                "icon": "integrationicon",
+                "id": "7",
+                "link": "/warehouses",
+                "enable": true
+            },
+            {
+                "title": "COD-Configuration",
+                "icon": "integrationicon",
+                "id": "8",
+                "link": "/cod-configuration",
+                "enable": true
+            },
+
+            {
+                "title": "Shipment Provider",
+                "icon": "integrationicon",
+                "id": "9",
+                "link": "/shipment-provider",
+                "enable": true
+            },
+            {
+                "title": "Connector",
+                "icon": "connectoricon",
+                "id": "10",
+                "link": "/integration",
+                "enable": true
+            },
+            {
+                "title": "Payment Provider",
+                "icon": "connectoricon",
+                "id": "10",
+                "link": "/payment-provider",
+                "enable": true
+            },
+           
+            {
+                "title": "Developer Tools",
+                "icon": "developericon",
+                "id": "12",
+                "link": "/developer-tools",
+                "enable": true
+            }
+        ]
+    }
+],
+
+    "accountMenu": [
+        {
+            "title": "Account",
+            "icon": "accountcircleicon",
+            "id":"1",
+            "enable": true,
+            "link": "/account"
+        }
+    ],
+    "planMenu": [
+        {
+            "title": "Plans",
+            "icon": "bookingicon",
+            "enable": true,
+            "link": "/plans"
+        }
+    ],
+
+    "help": [
+        {
+            "title": "Help",
+            "icon": "filtericon",
+            "enable": true,
+            "link": "/help"
+        }
+    ]
+   
+}
+
+

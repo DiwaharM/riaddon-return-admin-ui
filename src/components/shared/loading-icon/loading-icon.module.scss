@@ -1,0 +1,100 @@
+.loadingDiv1{
+  height: 100vh;
+  pointer-events: none;
+}
+.loadingDiv2{
+  pointer-events: none;
+}
+.primaryColor{
+  background-color: #6d6a6b;
+}
+.secondaryColor {
+  background-color: #45c1ae;
+}
+
+.loadingBackground {
+    display: block;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    // background: rgba(255 255 255 / 80%);
+    background-color: rgba(255,255,255,0.8);
+    // opacity: 0.8;
+    pointer-events: none;
+    z-index: 10000;
+}
+
+.fixedSpinner {
+    position: fixed;
+    top: 50%;
+    width: 100%;
+    z-index: 10024;
+}
+
+.ldsEllipsis {
+    pointer-events: none;
+    margin: auto;
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.ldsEllipsis div {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    animation-timing-function: cubic-bezier(0, 1, 1, 0);
+}
+
+.ldsEllipsis div:nth-child(1) {
+    left: 8px;
+    animation: lds-ellipsis1 5s infinite;
+}
+  
+.ldsEllipsis div:nth-child(2) {
+    left: 8px;
+    animation: lds-ellipsis2 5s infinite;
+}
+
+@keyframes lds-ellipsis1 {
+    0% {
+      transform: translate(-30px, 0);
+    }
+    25% {
+      transform: translate(0, 0);
+    }
+    50% {
+      transform: translate(30px, 0);
+    }
+    75% {
+      transform: translate(0, 0);
+    }
+    100% {
+      transform: translate(-30px, 0);
+    }
+  }
+
+  @keyframes lds-ellipsis2 {
+    0% {
+      transform: translate(30px, 0);
+    }
+    25% {
+      transform: translate(0, 0);
+    }
+    50% {
+      transform: translate(-30px, 0);
+    }
+    75% {
+      transform: translate(0, 0);
+      z-index: -1;
+    }
+    100% {
+      transform: translate(30px, 0);
+    }
+}
+  

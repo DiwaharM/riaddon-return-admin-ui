@@ -1,0 +1,29 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --config webpack.server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@apollo/client": "^3.7.3",
+    "aws-serverless-express": "^3.4.0",
+    "cross-fetch": "^3.1.5",
+    "express": "^4.18.2",
+    "graphql": "^16.6.0",
+    "jsdom": "^21.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.7.1",
+    "react-router-dom": "^6.4.5",
+    "shell-mfe-package": "^1.0.21",
+    "webpack-node-externals": "^3.0.0"
+  },
+  "devDependencies": {
+    "yaml-loader": "^0.8.0"
+  }
+}

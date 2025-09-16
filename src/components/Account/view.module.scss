@@ -1,0 +1,28 @@
+.statusUpdateView{
+    width: 100%;
+}
+.ToggleAlign1{
+    color: #000;
+}
+.toggleBorderView{
+    border: 1px solid lightgrey;
+}
+.downloadDiv {
+    margin: 20px 30px;
+    display: flex;
+    font-size: 15px;
+    justify-content: space-between;
+    font-family: sans-serif;
+}
+
+.downloadDiv input {
+    height: 30px;
+    border-radius: 30px;
+    outline: none;
+    padding: 0 20px;
+    min-width: 280px !important;
+    // border: 2px solid #feb8b8 !important;
+    border: 1px solid lightgrey;
+    margin: 0px 30px 0px -15px;
+    width: 50%;
+}

@@ -1,0 +1,26 @@
+.noDataContainer {
+    width: fit-content;
+    margin: 0px auto;
+}
+
+.noDataImage {
+    width: 250px;
+    height: 250px;
+}
+
+.noDataMsg {
+    text-align: center;
+    margin: 0px;
+}
+
+
+@media (max-width: 600px) {
+    .noDataImage {
+        width: 170px;
+        height: 170px;
+    }
+
+    .noDataMsg {
+        font-size: 14px;
+    }
+}

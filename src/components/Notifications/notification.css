@@ -1,0 +1,122 @@
+.ri-td-header-notification {
+    width: 25%;
+    padding: 20px 0px;
+    text-align: center;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+
+.ri-notification-title {
+    width: 25%;
+    text-align: center;
+}
+
+.ri-notification-width {
+    width: 25%;
+}
+
+.ri-delete-notification {
+    width: 25%;
+}
+
+.quill {
+    margin: 20px 20px;
+}
+
+.email-input input {
+    width: 100%;
+    padding: 10px 0px;
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    color: black;
+    border: 1px solid lightgray;
+    font-family: sans-serif;
+}
+
+.email-input {
+    margin: 20px 20px;
+}
+
+.send-option-box {
+    box-shadow: var(--p-card-shadow, 0 0 0 1px rgba(63, 63, 68, .05), 0 1px 3px 0 rgba(63, 63, 68, .15));
+    width: 97%;
+    margin-left: 17px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.send-option-email {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #5a608d;
+
+}
+
+.email-template {
+    width: 60%;
+}
+
+.right-panel {
+    width: 40%;
+}
+.right-panel h3{
+    padding: 0px 40px;
+
+}
+.ql-container.ql-snow{
+    height: 250px;
+}
+.email-template h2{
+    text-align: center;
+}
+.right-panel p{
+    margin: 0px 45px;
+}
+.right-panel ul{
+    list-style: none;
+}
+.right-panel li{
+    padding: 5px 0px;
+}
+.variable-button{
+    border: none;
+    background-color: white;
+    color: blue;
+    font-size: 16px;
+}
+.right-panel-flex {
+    display: flex;
+    gap: 20px;
+    width: 96%;
+    padding: 20px 0px;
+    background-color: var(--p-surface, #fff);
+    border-radius: var(--p-border-radius-wide, 3px);
+    box-shadow: var(--p-card-shadow, 0 0 0 1px rgba(63, 63, 68, .05), 0 1px 3px 0 rgba(63, 63, 68, .15));
+    margin: 20px 20px;
+
+}
+
+.email-button-div {
+    margin: 0px 30px;
+    background-color: mediumblue;
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+}
+.updateButtonEmail{
+    margin-left: 10px;
+    background: black;
+    border: none;
+    color: white;
+    padding: 5px 5px;
+    border-radius: 4px;
+}
+.editEmail{
+    padding: 5px 5px;
+}

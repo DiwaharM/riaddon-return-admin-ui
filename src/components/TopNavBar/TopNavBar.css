@@ -1,0 +1,221 @@
+body {
+    margin: 0;
+}
+
+
+  
+    /* .topnavbar { */
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    padding: 5px 1rem;
+    width: 100%;
+    top: 0;
+    left: 58px;
+    z-index: 1000; */
+    /* background-color: #fce6df; */
+    /* color: white; */
+    /* height: 85px; */
+    /* gap: 10px; */
+    /* transition: width 0.1s ease, left 0.1s ease; */
+/* } */
+    
+
+.topnavbar .menu-icon {
+    /* display: none; */
+    /* Hide by default */
+    cursor: pointer;
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
+
+.topnavbar .menu-icon svg {
+    height: 30px;
+}
+
+.topnavbar .logo img {
+    height: 100%;
+    margin-right: 105px;
+    /* width: 100%; */
+}
+
+.topnavbar .logo {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    /* padding-left: 7%; */
+    height: 75px;
+    margin: 0px auto;
+}
+
+.topnavbar .logout {
+    display: flex;
+    align-items: center;
+    /* margin-left: auto; */
+}
+
+.topnavbar .logout span {
+    margin-right: 0.5rem;
+    padding-bottom: 5px;
+}
+
+.topnavbar .logout button {
+    color: white;
+    background: #44c2ae;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.topnavbar .logout button svg {
+    height: 30px;
+    stroke: white;
+}
+
+.topnavbar .logout button svg g path {
+    stroke: white;
+}
+
+.topnavbar .settings button {
+    color: white;
+    background: #44c2ae;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.topnavbar .settings button svg {
+    height: 30px;
+    stroke: white;
+}
+
+.topnavbar .settings button svg g path {
+    fill: white;
+}
+
+
+
+.topnavbar .settings .dropdown {
+    position: absolute;
+    top: 72px;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    /* z-index: 1; */
+}
+
+.topnavbar .settings .dropdown a {
+    display: block;
+    color: #44c2ae;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+.sideNavContent {
+    /* background-color: #fce6df; */
+    
+    background: #e5e9ef;
+    margin-top: -20px;
+}
+.sideNavContent .open {
+    margin-left: 0px;
+       width: calc(100%-200px);
+       margin-top: -25px;
+       overflow-y: scroll; 
+       height: 625px;
+        top: 120px; 
+        position: fixed;
+   }
+.closeMenu{
+    margin-left: 4.4%;
+    width: calc(100%-4.4%);
+
+}
+.openMenu{
+    margin-left: 250px;
+    width: calc(100%-200px);
+}
+.integrated-text-top{
+    font-size: 20px;
+    color: black;
+    width: 20%;
+    width: fit-content;
+    background: white;
+    box-shadow: 0 0 0 1px rgba(63,63,68,.05), 0 1px 3px 0 rgba(63,63,68,.15);
+    border-radius: 3px;
+    margin-right: 81px;
+    padding: 10px;
+}
+
+
+   
+.logoutIcon {
+    cursor: pointer;
+}
+
+.headerTitle {
+    font-size: 28px;
+    font-weight: 700;
+    width: 15%;
+    text-align: right;
+    color: whitesmoke;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.width15 {
+    width: 15%;
+}
+
+.width10 {
+    width: 10%;
+}
+
+@media (max-width: 768px) {
+    .topnavbar .menu-icon {
+        display: block;
+    }
+
+    .topnavbar .settings .dropdown {
+        padding: 1px;
+    }
+}
+@media (max-width:600px){
+    .closeMenu{
+        margin-left: 14%;
+        width: 100%;
+    
+    }
+    .openMenu{
+    margin-left: 200px;
+    width: calc(100%-200px);
+}
+    .sideNavContent.openMenu {
+    display: none;
+    }
+    .sideNavContent {
+        margin-top: 65px;
+    }
+    .topnavbar {
+        height: 55px;
+    }
+    .headerTitle {
+        width: 50%;
+    }
+    .topnavbar .logo {
+     
+        height: 50px;
+    }
+    .integrated-text-top{
+        font-size: 12px;
+      
+        height: 50%;
+        width: 30%;
+      
+    }
+    .topnavbar {
+        left: 56px;
+    }
+   
+}

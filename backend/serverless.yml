@@ -1,0 +1,15 @@
+service: test-lambda-1
+
+provider:
+  name: aws
+  runtime: nodejs14.x
+  stage: qa
+  region: ap-south-1
+
+functions:
+  app:
+    handler: server-build/index.handler
+    events:
+      - http:
+          path: /
+          method: GET

@@ -1,0 +1,110 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    // padding: 100px 0px;
+    // background-color: whitesmoke;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 60px;
+    text-align: center;
+    // width: 100%;
+}
+
+.checkMark {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #183b61;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 40px auto;
+    position: relative;
+    animation: animate .6s linear alternate-reverse infinite;
+    transition: .6s ease;
+}
+
+.checkMarkIcon {
+    font-size: 36px;
+    color: #fff;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.viewOrderButton {
+    background-color: #fff;
+    color: #183b61;
+    border: 1px solid #183b61;
+}
+
+.continueShoppingButton {
+    background-color: #183b61;
+    color: #fff;
+}
+
+.noData {
+    margin: 30px 0px;
+}
+
+@keyframes animate {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.09);
+    }
+}
+
+.btnRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 950px) {
+    .container {
+        padding: 50px 0px;
+    }
+
+    .card {
+        padding: 40px 20px;
+    }
+}
+
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #09f;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }

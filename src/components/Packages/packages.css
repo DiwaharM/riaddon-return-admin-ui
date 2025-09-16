@@ -1,0 +1,137 @@
+.package-template-page {
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    padding: 40px 19px;
+    margin: 20px 18px;
+    width: 93%;
+}
+
+/* Header */
+.package-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.package-header h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.back-button,
+.save-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.back-button {
+    background-color: #ddd;
+    color: #333;
+}
+
+.back-button:hover {
+    background-color: #ccc;
+}
+
+.save-button {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.save-button:hover {
+    background-color: #0056b3;
+}
+
+/* Form Layout */
+.package-template-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 150px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+
+.form-group select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 96%;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 96%;
+}
+
+
+input::placeholder {
+    color: #aaa;
+}
+.ri-td-header-packages {
+    width: 13%;
+    padding: 20px 0px;
+    text-align: center;
+    font-weight: 600;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+.form-group input:focus,
+select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+.ri-delete-packages {
+    width: 13%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.ri-package-title {
+    width: 13%;
+    font-size: 14px;
+    text-align: center;
+}
+
+.ri-package-name-exit {
+    font-family: sans-serif;
+    color: red;
+    margin: 5px 5px;
+}

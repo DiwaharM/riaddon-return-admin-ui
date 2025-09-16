@@ -1,0 +1,56 @@
+.sizecharttableupdate{
+    display: flex;
+      width: 98% !important;
+      margin-top: 36px;
+      padding-top: 0rem;
+      border-top: 2px solid lightgray;
+  
+  }
+  .namesizecharttable{
+    color: #202223;
+    font-weight: 600;
+    line-height: 1.5rem;
+    font-size: 1.0625rem;
+    padding: 56px 20px 7px 15px;
+  }
+  .contenttable{
+    font-size: 16px;
+    padding: 11px 18px 2px 15px;
+    color: var(--p-text-subdued);
+  }
+  .imagebuttonadd {
+    width: 100%;
+    margin: 30px;
+}
+.editButtons{
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 16px;
+    color: white;
+    background-color: black;
+}
+.updatesizechart {
+    border-radius: 4px;
+    margin-left: 20px;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    background: black;
+}
+.cancelbtn{
+    border-radius: 4px;
+    margin-left: 20px;
+    border-radius: 4px;
+    color: white;
+    padding: 8px;
+    border: none;
+    background: black;
+}
+.actionsdropdown{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background: white;
+}
